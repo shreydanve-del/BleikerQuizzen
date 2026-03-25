@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - BleikerQuizzen</title>
+    <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+    <nav class="navbar">
+    <ul>
+        <a href="../index.html"><img src="../img/no backround.png" alt="" id="logo" class="logo"></a>
+        <li><a href="grafikk.html">Grafisk profil</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="video.html">Videoinnslag</a></li>       
+        <li><a href="some.html">SoMe</a></li>       
+    </ul>
+    </nav>
+
+    <div id="hero">
+        <h1>Bleiker Quiz</h1>
+        <h2>Test din kunnskap om Bleiker vgs!</h2>
+    </div>
+
+    <div id="quiz-container">
+        <div id="question-container">
+            <div id="current-score">Poeng: 0</div>
+            <h2 id="question">Spørsmål</h2>
+            <div id="options">
+                <button class="option-btn" data-option="A">Alternativ A</button>
+                <button class="option-btn" data-option="B">Alternativ B</button>
+                <button class="option-btn" data-option="C">Alternativ C</button>
+                <button class="option-btn" data-option="D">Alternativ D</button>
+            </div>
+        </div>
+        <div id="feedback" style="display: none;">
+            <p id="feedback-text"></p>
+            <button id="next-btn">Neste</button>
+        </div>
+        <div id="result" style="display: none;">
+            <h2>Din poengsum: <span id="score"></span></h2>
+            <h3>Highscore</h3>
+            <ol id="highscore-list"></ol>
+            <button id="restart-btn">Start på nytt</button>
+        </div>
+        <div id="name-input" style="display: none;">
+            <label for="player-name">Skriv inn navnet ditt:</label>
+            <input type="text" id="player-name">
+            <button id="submit-name">Start Quiz</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Laget av</h3>
+                <p>Shreyas danve</p>
+            </div>
+            <div class="footer-section">
+                <img src="../img/no backround.png" alt="BleikerQuizzen Logo" class="footer-logo">
+            </div>
+            <div class="footer-section">
+                <h3>Kontakt</h3>
+                <p>Epost: Shreyasdanve@gmail.com</p>
+                <p>Mobil nummer: 12 34 56 78</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/quiz.js"></script>
+</body>
+</html>

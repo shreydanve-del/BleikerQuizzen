@@ -1,0 +1,288 @@
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #0a3a70 0%, #004e89 100%);
+    padding: 20px 20px;
+}
+
+ul {
+    display: flex;
+    width: 100%;
+    max-width: 1200px;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1rem;
+    font-family: var(--font-heading);
+    padding: 0.42rem 0.75rem;
+    border-radius: 999px;
+    transition: all 0.25s ease;
+}
+
+a:hover,
+a.active {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.15);
+    box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.35);
+    transform: translateY(-1px);
+}
+
+a.active {
+    background-color: rgba(255, 107, 53, 0.85);
+    color: #ffffff;
+}
+
+
+#logo {
+    width: 150px;
+}
+
+.logo {
+    
+}
+
+body {
+    margin: 0;
+    background-color: #EFA320;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1.5rem;
+}
+
+.buttons a,
+.btn {
+    padding: 0.8rem 1.6rem;
+    background: linear-gradient(135deg, #21409a 0%, #4e7bcd 100%);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 30px;
+    font-family: "Franklin", sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+
+.buttons a:hover,
+.btn:hover {
+    transform: translateY(-2px) scale(1.02);
+    filter: brightness(1.08);
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.3);
+}
+
+.buttons a:active,
+.btn:active {
+    transform: translateY(1px) scale(0.98);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+#hero {
+    display: flex;
+    flex-direction: column;
+    padding: 100px 100px;
+   align-items: center;
+}
+
+h1 {
+    font-size: 64px;
+    font-family: "Franklin";
+}
+
+h2 {
+    font-size: 20px;
+}
+
+@font-face {
+    font-family: "Franklin";
+    src: url("../fonts/Franklin\ Gothic\ Heavy\ Regular.ttf");
+}
+
+.buttons a:hover {
+    transform: scale(1.2);
+    display: inline-block;
+    background-color: #5d79bb;
+}
+
+.navbar a:hover {
+background-color: #EFA320 ;
+padding: 10px;
+border-radius: 25px;
+}
+
+
+
+.content-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 10%;
+  gap: 40px;
+}
+
+
+.text {
+  max-width: 500px;
+}
+
+.text p {
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+
+button {
+  background-color: #6b5cff;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+
+.video-box {
+  width: 250px;
+  height: 200px;
+  background-color: #6b5cff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 300px;
+}
+
+footer {
+  background: linear-gradient(135deg, #1a252f 0%, #2d3748 100%);
+  color: white;
+  padding: 50px 20px;
+  margin-top: 80px;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  text-align: center;
+}
+
+.footer-section h3 {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  color: #e2e8f0;
+  font-family: "Franklin", sans-serif;
+}
+
+.footer-section p {
+  color: #cbd5e0;
+}
+
+
+#quiz-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+#question-container h2 {
+  margin-bottom: 20px;
+}
+
+.option-btn {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0;
+  background-color: #21409a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.option-btn:hover {
+  background-color: #4e7bcd;
+}
+
+.option-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+#feedback {
+  text-align: center;
+  margin-top: 20px;
+}
+
+#result {
+  text-align: center;
+}
+
+#name-input {
+  text-align: center;
+  margin-top: 20px;
+}
+
+#name-input input {
+  padding: 10px;
+  font-size: 16px;
+}
+
+#name-input button {
+  padding: 10px 20px;
+  background-color: #21409a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#name-input button:hover {
+  background-color: #4e7bcd;
+}
+
+#current-score {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #21409a;
+}
+
+.footer-logo {
+  width: 230px;
+}
+
+.footer-logo:hover {
+  transform: scale(1.05);
+}
+
+
+
+
+
+
+
+
