@@ -206,6 +206,31 @@ footer {
   padding: 20px;
 }
 
+#progress-bar {
+  width: 100%;
+  height: 20px;
+  background-color: #ddd;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+#progress {
+  height: 100%;
+  background-color: #21409a;
+  width: 0%;
+  transition: width 0.3s ease;
+}
+
+#question-container {
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
 #question-container h2 {
   margin-bottom: 20px;
 }
@@ -213,23 +238,35 @@ footer {
 .option-btn {
   display: block;
   width: 100%;
-  padding: 10px;
-  margin: 5px 0;
-  background-color: #21409a;
+  padding: 15px;
+  margin: 10px 0;
+  background: linear-gradient(135deg, #21409a 0%, #4e7bcd 100%);
   color: white;
   border: none;
-  border-radius: 5px;
+  border-radius: 10px;
   cursor: pointer;
   font-size: 16px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
 .option-btn:hover {
-  background-color: #4e7bcd;
+  background: linear-gradient(135deg, #4e7bcd 0%, #21409a 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.option-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
 }
 
 .option-btn:disabled {
   background-color: #ccc;
   cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
 }
 
 #feedback {
